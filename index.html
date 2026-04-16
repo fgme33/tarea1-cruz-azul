@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cruz Azul - Página Estática</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <header class="site-header">
+        <div class="brand">
+          <div class="brand-logo">
+            <img src="assets/logo.svg" alt="Logo Cruz Azul" />
+          </div>
+          <div>
+            <span class="brand-name">Cruz Azul</span>
+            <span class="brand-subtitle">México</span>
+          </div>
+        </div>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#inicio">Inicio</a>
+          <a href="#noticias">Noticias</a>
+          <a href="#plantel">Plantel</a>
+          <a href="#calendario">Calendario</a>
+          <a href="#tienda">Tienda</a>
+          <a href="#aficion">Afición</a>
+          <a href="#club">Club</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="inicio">
+          <div class="hero-copy">
+            <p class="eyebrow">¡UNIDOS POR LA GLORIA, CRUZ AZUL!</p>
+            <h1>Vive la pasión y la actualidad del club más grande de México.</h1>
+            <p class="hero-text">Noticias, calendario y novedades de la Máquina Cementera en una sola página.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#boletos">Boletos</a>
+              <a class="button secondary" href="#noticias">Últimas noticias</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img class="hero-image" src="assets/hero-image.svg" alt="Imagen Cruz Azul" />
+            <div class="hero-card">
+              <span>Próximo partido</span>
+              <strong>VS America</strong>
+              <p>Estadio Azteca • 15 de mayo • 19:00</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section news" id="noticias">
+          <div class="section-heading">
+            <div>
+              <span>Últimas noticias</span>
+              <h2>Entérate de lo más reciente</h2>
+            </div>
+            <a class="link-button" href="#">Ver todas</a>
+          </div>
+          <div class="cards-grid">
+            <article class="news-card">
+              <div class="card-image">
+                <img src="assets/news1.svg" alt="Triunfo en el Clásico ante América" />
+              </div>
+              <div class="card-content">
+                <h3>Triunfo en el Clásico ante América</h3>
+                <p>La Máquina se impuso con autoridad y sigue en la pelea por la cima de la tabla.</p>
+              </div>
+            </article>
+            <article class="news-card">
+              <div class="card-image">
+                <img src="assets/news2.svg" alt="Previa del partido contra Chivos" />
+              </div>
+              <div class="card-content">
+                <h3>Previa del partido contra Chivos</h3>
+                <p>Todo lo que necesitas saber sobre el rival del fin de semana y la alineación esperada.</p>
+              </div>
+            </article>
+            <article class="news-card">
+              <div class="card-image">
+                <img src="assets/news3.svg" alt="Previa del partido contra Toluca" />
+              </div>
+              <div class="card-content">
+                <h3>Previa del partido contra Toluca</h3>
+                <p>La Máquina busca extender su buen momento en el estadio frente a los escarlatas.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section schedule" id="calendario">
+          <div class="section-heading">
+            <div>
+              <span>Calendario próximos partidos</span>
+              <h2>Fechas importantes</h2>
+            </div>
+            <a class="link-button" href="#">Comprar boletos</a>
+          </div>
+          <div class="cards-grid schedule-grid">
+            <article class="schedule-card">
+              <span>Viernes 17 de mayo</span>
+              <strong>Pumas vs Cruz Azul</strong>
+              <p>15:00 hrs</p>
+              <a class="button tertiary" href="#">Comprar boletos</a>
+            </article>
+            <article class="schedule-card">
+              <span>Sábado 23 de mayo</span>
+              <strong>Cruz Azul vs Chivas</strong>
+              <p>19:00 hrs</p>
+              <a class="button tertiary" href="#">Comprar boletos</a>
+            </article>
+            <article class="schedule-card">
+              <span>Domingo 31 de mayo</span>
+              <strong>Atlas vs Cruz Azul</strong>
+              <p>17:00 hrs</p>
+              <a class="button tertiary" href="#">Comprar boletos</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section featured" id="plantel">
+          <div class="section-heading full-width">
+            <div>
+              <span>Destacados de la plantilla</span>
+              <h2>Conoce a los líderes</h2>
+            </div>
+          </div>
+          <div class="featured-grid">
+            <article class="featured-card">
+              <h3>Jonathan Rodriguez</h3>
+              <p>Delantero estrella, siempre en busca del gol decisivo.</p>
+            </article>
+            <article class="featured-card">
+              <h3>Orbelín Pineda</h3>
+              <p>Controla el juego en el medio campo y aporta magia ofensiva.</p>
+            </article>
+            <article class="featured-card">
+              <h3>Jesús Corona</h3>
+              <p>Portero y capitán, pieza fundamental para cerrar los partidos.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-links">
+          <a href="#">Contacto</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+        </div>
+        <div class="social-links">
+          <span>Seguinos:</span>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

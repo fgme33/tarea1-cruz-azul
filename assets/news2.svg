@@ -1,0 +1,13 @@
+<svg width="600" height="360" viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="news2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#184b99" />
+      <stop offset="100%" stop-color="#4080d4" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="28" fill="url(#news2)" />
+  <rect x="90" y="80" width="70" height="70" rx="18" fill="rgba(255,255,255,0.22)" />
+  <rect x="190" y="90" width="260" height="20" rx="10" fill="rgba(255,255,255,0.24)" />
+  <rect x="190" y="130" width="240" height="20" rx="10" fill="rgba(255,255,255,0.2)" />
+  <rect x="190" y="170" width="200" height="20" rx="10" fill="rgba(255,255,255,0.16)" />
+</svg>
